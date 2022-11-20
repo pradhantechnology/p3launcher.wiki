@@ -1,6 +1,10 @@
 Welcome to the p3launcher wiki! (**WIP - this might change often**)
 
-# Confession
+
+# Preface
+Many years ago i embarked on a similar journey and created [Starter](https://vimeo.com/233693013). At the time of its development my main focus was to be able to launch application with a preconfigured environment. It was also inspired by similar tools used in the animation industries.
+
+## Confession
 Im re-inventing wheel!
 although rez is an open source package i will refrain from copying the codes and algorithms from it directly. I just want to borrow the concept of re using packages to configure environments. Then i will try build based on that concept. One of the most important purpose of this exercise is to experience the process of failing and learning.
 
@@ -25,7 +29,7 @@ p3launchPkg.py is the package configuration file. same as package.py in rez. It 
 2. requirements: list of other packages necessary to be included in the environment to use this package.
 4. commands: used to initialize this package
 
-### example
+### Example
 ```
 name = "pythonPakcageName"
 
