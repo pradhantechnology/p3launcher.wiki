@@ -19,11 +19,24 @@ p3launcher is inspired by [rez](https://github.com/AcademySoftwareFoundation/rez
 Any folder containing p3launchPkg.py file is a p3launcher package. p3launcher will be able to find these packages in the P3LAUNCHPKGPATHS. 
 
 ### p3launchPkg.py
-p3launchPkg.py is the package configuration file. It will consists of variables such as version, requirements and a pre and post command function.
+p3launchPkg.py is the package configuration file. same as package.py in rez. It constists of metadatas for a package. why the weired name you ask? I just wanted to give a unique name. It will consist of variables such as version, requirements and commands function.
+1. name: name of the package this belongs to 
 1. version: semantic version of this package ([More Info](https://semver.org/))
 2. requirements: list of other packages necessary to be included in the environment to use this package.
-3. preCommand: runs before adding package to the env (could be useful to)
-4. postCommand: runs after adding package to the env
+4. commands: used to initialize this package
 
-1. all python pakcages are stored in the 
-2. launch application
+### example
+```
+name = "pythonPakcageName"
+
+version = "1.2.3"
+
+authors = ["John Doe"]
+
+requires = [
+    "python-2.7+"
+]
+
+def commands():
+    env.PYTHONPATH.append("{root}")
+```
